@@ -123,3 +123,12 @@ header p {
     font-size: 13px;
     color: #7f8c8d;
 }
+.result-card-link {
+    text-decoration: none;
+}
+
+.result-card:hover {
+    background-color: #f0f7ff;
+    border-color: #3498db;
+    transition: 0.2s;
+}
