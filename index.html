@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobby & Weather Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 Hobby & Weather Finder</h1>
+            <p>Find the best local spots for your favorite hobby and the ideal day to go!</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input type="text" id="hobbyInput" placeholder="What do you want to do? (e.g., photography, basketball, skating)...">
+                <button id="searchBtn">Find Spots</button>
+            </div>
+
+            <div id="weatherSection" class="weather-card hidden">
+                <h3>🌤️ Weekly Weather Recommendation</h3>
+                <p id="weatherAdvice">Enter a hobby to see the best day for it!</p>
+            </div>
+
+            <div id="resultsSection" class="results-container">
+                <!-- Local spots will show up here -->
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
